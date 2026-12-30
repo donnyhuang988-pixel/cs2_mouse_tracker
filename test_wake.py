@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 import time
 
-URL = "https://cs2mousetracker-dd6zri2zn7hatssysq28q5.streamlit.app/"
+URL = "https://cs2mousetracker-6parrkeuihjsf2z26cvmuq.streamlit.app/"
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
